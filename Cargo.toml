@@ -1,0 +1,12 @@
+[package]
+name = "ivm-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Incremental view maintenance with delta-equals-recompute certificates"
+repository = "https://github.com/SuperInstance/ivm-core"
+keywords = ["incremental", "view-maintenance", "database", "delta", "certificate"]
+categories = ["science", "algorithms"]
+
+[dependencies]
